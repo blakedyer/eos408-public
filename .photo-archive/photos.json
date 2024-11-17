@@ -1,1 +1,86 @@
-[]
+[
+ {
+  "path": "Lectures/images/Oahu_reef_tides.jpg",
+  "bytes": 10989277,
+  "sha256": "8d89e743a8c19f5d451dc60362ffa26272b32c0ca65332d0837f9b33004b9b32",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/8d/8d89e743a8c19f5d451dc60362ffa26272b32c0ca65332d0837f9b33004b9b32.jpg"
+ },
+ {
+  "path": "Lectures/images/Stearns1935_Fig1a.png",
+  "bytes": 1431564,
+  "sha256": "599b0be40e1bd740e238206a52388f86c84b150a222575f749aacd41e648e2b5",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/59/599b0be40e1bd740e238206a52388f86c84b150a222575f749aacd41e648e2b5.png"
+ },
+ {
+  "path": "Lectures/images/Stearns1935_Fig1b.png",
+  "bytes": 1360014,
+  "sha256": "6c055fcd3fbe4de306636ba271ab2ee0d924c1ae193a2e8ce15c111e5bbfd554",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/6c/6c055fcd3fbe4de306636ba271ab2ee0d924c1ae193a2e8ce15c111e5bbfd554.png"
+ },
+ {
+  "path": "Lectures/images/WorkshopFigures2023/Paige/Figure1.png",
+  "bytes": 4578222,
+  "sha256": "e7966831a0c5b3b9df866d4aac5d34f844096f43e1e6f35f25ba74265dbd3f9e",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/e7/e7966831a0c5b3b9df866d4aac5d34f844096f43e1e6f35f25ba74265dbd3f9e.png"
+ },
+ {
+  "path": "Lectures/images/backpacking.jpg",
+  "bytes": 601753,
+  "sha256": "5e3d796375304568755dc466e216413ca0f77ade940d2ea07c49128b276bf702",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/5e/5e3d796375304568755dc466e216413ca0f77ade940d2ea07c49128b276bf702.jpg"
+ },
+ {
+  "path": "Lectures/images/bahamas_work.jpg",
+  "bytes": 735759,
+  "sha256": "980ddcfff2b50e3a8a191f049208e52736ba4902cbd9606ac5ed673bc6a08f29",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/98/980ddcfff2b50e3a8a191f049208e52736ba4902cbd9606ac5ed673bc6a08f29.jpg"
+ },
+ {
+  "path": "Lectures/images/blake.jpg",
+  "bytes": 42388,
+  "sha256": "d227e2e766ed64b8a4a4ee5f699a8680b0ff0f1a192eb750893f69f8c7cd3083",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/d2/d227e2e766ed64b8a4a4ee5f699a8680b0ff0f1a192eb750893f69f8c7cd3083.jpg"
+ },
+ {
+  "path": "Lectures/images/blake2.jpg",
+  "bytes": 111305,
+  "sha256": "a502b97c8f2f9f367a93dcad733a3a0bc52d6fd0321c57d778e6b70710451aff",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a5/a502b97c8f2f9f367a93dcad733a3a0bc52d6fd0321c57d778e6b70710451aff.jpg"
+ },
+ {
+  "path": "Lectures/images/cmuc2023blake.jpg",
+  "bytes": 4774010,
+  "sha256": "5f2cf4cf79de1a2636f612c5393fe1a027958715a6ec972faad71a6e91ef42a5",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/5f/5f2cf4cf79de1a2636f612c5393fe1a027958715a6ec972faad71a6e91ef42a5.jpg"
+ },
+ {
+  "path": "Lectures/images/fieldwork.jpg",
+  "bytes": 702339,
+  "sha256": "2777c637fd8261838ea511913bc65a3c6281b1a1dfcf756e51f32faa053c9207",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/27/2777c637fd8261838ea511913bc65a3c6281b1a1dfcf756e51f32faa053c9207.jpg"
+ },
+ {
+  "path": "Lectures/images/hawaii.jpg",
+  "bytes": 1300553,
+  "sha256": "70d737aab71ceb366a23de3f7954f1e556c814d078d3dc316897b99a06e82209",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/70/70d737aab71ceb366a23de3f7954f1e556c814d078d3dc316897b99a06e82209.jpg"
+ },
+ {
+  "path": "Lectures/images/honaker_snow.jpg",
+  "bytes": 527301,
+  "sha256": "2d06fa85490ed4139c11b7542ef70864f2611502888412cc8bdd29343bf6bbed",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/2d/2d06fa85490ed4139c11b7542ef70864f2611502888412cc8bdd29343bf6bbed.jpg"
+ },
+ {
+  "path": "Lectures/images/marine_geo_molokai.jpg",
+  "bytes": 12818707,
+  "sha256": "d9762b3fa58a3735b06b60e5b946d75207931a3efdd5bbb266b887c955d4a65c",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/d9/d9762b3fa58a3735b06b60e5b946d75207931a3efdd5bbb266b887c955d4a65c.jpg"
+ },
+ {
+  "path": "Lectures/images/sea_level_TCI.jpg",
+  "bytes": 18171792,
+  "sha256": "005c6fe3d8530b9a88a33b5d3d978a7b858f3ee97e0999e4f3091b12e14ec459",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/00/005c6fe3d8530b9a88a33b5d3d978a7b858f3ee97e0999e4f3091b12e14ec459.jpg"
+ }
+]
