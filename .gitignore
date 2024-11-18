@@ -1,4 +1,4 @@
-*.ipynb
+**/.ipynb_checkpoints/*
 # Backblaze photographic inputs
 /Lectures/images/Oahu_reef_tides.jpg
 /Lectures/images/Stearns1935_Fig1a.png
