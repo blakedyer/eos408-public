@@ -78,6 +78,12 @@
   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/d9/d9762b3fa58a3735b06b60e5b946d75207931a3efdd5bbb266b887c955d4a65c.jpg"
  },
  {
+  "path": "Lectures/images/paintbrushes.webp",
+  "bytes": 101450,
+  "sha256": "a7d81e7769995f7461dfeef32177199080610b3c9992ab308d62a36d44b93c71",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a7/a7d81e7769995f7461dfeef32177199080610b3c9992ab308d62a36d44b93c71.webp"
+ },
+ {
   "path": "Lectures/images/sea_level_TCI.jpg",
   "bytes": 18171792,
   "sha256": "005c6fe3d8530b9a88a33b5d3d978a7b858f3ee97e0999e4f3091b12e14ec459",
