@@ -1,5 +1,11 @@
 [
  {
+  "path": "Lectures/images/Gouden kalf_2781.JPG",
+  "bytes": 280952,
+  "sha256": "131827263c08a571d3287f3ccb7b7d61cc3d64cfccb053b00276353031c78252",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/13/131827263c08a571d3287f3ccb7b7d61cc3d64cfccb053b00276353031c78252.jpg"
+ },
+ {
   "path": "Lectures/images/Oahu_reef_tides.jpg",
   "bytes": 10989277,
   "sha256": "8d89e743a8c19f5d451dc60362ffa26272b32c0ca65332d0837f9b33004b9b32",
@@ -16,6 +22,12 @@
   "bytes": 1360014,
   "sha256": "6c055fcd3fbe4de306636ba271ab2ee0d924c1ae193a2e8ce15c111e5bbfd554",
   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/6c/6c055fcd3fbe4de306636ba271ab2ee0d924c1ae193a2e8ce15c111e5bbfd554.png"
+ },
+ {
+  "path": "Lectures/images/Sterneck1887_Pendulum.png",
+  "bytes": 1369890,
+  "sha256": "7e1808341645914b3e10efba9c2e33439b1272d6d157d473a159c85ad530ebec",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/7e/7e1808341645914b3e10efba9c2e33439b1272d6d157d473a159c85ad530ebec.png"
  },
  {
   "path": "Lectures/images/WorkshopFigures2023/Paige/Figure1.png",
