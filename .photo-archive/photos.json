@@ -100,5 +100,11 @@
   "bytes": 18171792,
   "sha256": "005c6fe3d8530b9a88a33b5d3d978a7b858f3ee97e0999e4f3091b12e14ec459",
   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/00/005c6fe3d8530b9a88a33b5d3d978a7b858f3ee97e0999e4f3091b12e14ec459.jpg"
+ },
+ {
+  "path": "Lectures/images/story.webp",
+  "bytes": 1460796,
+  "sha256": "7ed8c97075404c0b0f72082066d99154349bad8c9b9bdf6c09b8bd9607383f37",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/7e/7ed8c97075404c0b0f72082066d99154349bad8c9b9bdf6c09b8bd9607383f37.webp"
  }
 ]
