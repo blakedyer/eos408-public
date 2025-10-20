@@ -106,5 +106,17 @@
   "bytes": 1460796,
   "sha256": "7ed8c97075404c0b0f72082066d99154349bad8c9b9bdf6c09b8bd9607383f37",
   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/7e/7ed8c97075404c0b0f72082066d99154349bad8c9b9bdf6c09b8bd9607383f37.webp"
+ },
+ {
+  "path": "Lectures/images/tristan.jpg",
+  "bytes": 431324,
+  "sha256": "4058d22f250a92ad44711e2c6691d05b5dcf2144d3f1530a21a764cdf6c3563e",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/40/4058d22f250a92ad44711e2c6691d05b5dcf2144d3f1530a21a764cdf6c3563e.jpg"
+ },
+ {
+  "path": "Lectures/images/tubuai.webp",
+  "bytes": 125006,
+  "sha256": "555bdb428e1fec8994788f6b7dda791083792f5e1eb2cd09673d2c27e64ff0b6",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/55/555bdb428e1fec8994788f6b7dda791083792f5e1eb2cd09673d2c27e64ff0b6.webp"
  }
 ]
