@@ -1,9 +1,177 @@
 [
  {
+  "path": "Lectures/images/CrookedIsland/A.jpg",
+  "bytes": 1806447,
+  "sha256": "e41e31402ee536ee958657572c4e5bb98f2868aaa14fbda860837a7ebd621e6e",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/e4/e41e31402ee536ee958657572c4e5bb98f2868aaa14fbda860837a7ebd621e6e.jpg"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/B.jpg",
+  "bytes": 14141911,
+  "sha256": "f1acaf58c21460556c743e6879146b0efe1f889dc9c830dfd04725ec9d992903",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/f1/f1acaf58c21460556c743e6879146b0efe1f889dc9c830dfd04725ec9d992903.jpg"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/C.jpg",
+  "bytes": 6330095,
+  "sha256": "d9082e25077cc710770a7e9fada2dba769f3b3ddb1c23905a8db3acd8239816b",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/d9/d9082e25077cc710770a7e9fada2dba769f3b3ddb1c23905a8db3acd8239816b.jpg"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/D.jpg",
+  "bytes": 12504371,
+  "sha256": "d214bb0bb36d16225079e55ddb93ab6f9087c2739997276909c066b70a318168",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/d2/d214bb0bb36d16225079e55ddb93ab6f9087c2739997276909c066b70a318168.jpg"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/E.jpg",
+  "bytes": 2558111,
+  "sha256": "10e64121855e16ad52fe4f4cef85e89e3861f3bef35210f7b766c2dc939ebc1b",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/10/10e64121855e16ad52fe4f4cef85e89e3861f3bef35210f7b766c2dc939ebc1b.jpg"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/F.jpg",
+  "bytes": 17130801,
+  "sha256": "7b888bcc7197cb42af0ee8c8712a991838cb516c0046857f07bd1b0813fd9a02",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/7b/7b888bcc7197cb42af0ee8c8712a991838cb516c0046857f07bd1b0813fd9a02.jpg"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/G.jpg",
+  "bytes": 3146440,
+  "sha256": "f2d08ded78e4e1226a4a80d0267c546f0e14df481fe431b5634132128e628acd",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/f2/f2d08ded78e4e1226a4a80d0267c546f0e14df481fe431b5634132128e628acd.jpg"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/H.jpg",
+  "bytes": 3477601,
+  "sha256": "8dd3390c523273038e5f809c3460fbe1e43f66a57a45ef3b96ac0d8711298d7c",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/8d/8dd3390c523273038e5f809c3460fbe1e43f66a57a45ef3b96ac0d8711298d7c.jpg"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/I.jpg",
+  "bytes": 3310072,
+  "sha256": "ca4703726fd86112383629b5c9f084fa9f0464e772581edf62a6531b8f4b8f33",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/ca/ca4703726fd86112383629b5c9f084fa9f0464e772581edf62a6531b8f4b8f33.jpg"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/J.jpg",
+  "bytes": 11354062,
+  "sha256": "99d105ccda31be497864311da86d403aa584030c71560dc0f4b3bdcd46aeb5ab",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/99/99d105ccda31be497864311da86d403aa584030c71560dc0f4b3bdcd46aeb5ab.jpg"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/K.jpg",
+  "bytes": 10200869,
+  "sha256": "c24d7e384e7ac1745d62f930bfa93e56efebe049c0d8a5f85d72a5d68801ca2e",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/c2/c24d7e384e7ac1745d62f930bfa93e56efebe049c0d8a5f85d72a5d68801ca2e.jpg"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/L.jpg",
+  "bytes": 17903425,
+  "sha256": "d1c9766fe259f3b90a10bdaa9770ba48d43cba21f5ade4489735998f8a9b5d41",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/d1/d1c9766fe259f3b90a10bdaa9770ba48d43cba21f5ade4489735998f8a9b5d41.jpg"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/cross_section_photo.png",
+  "bytes": 9857288,
+  "sha256": "15a82d19fa6b3d1f2972ba1eb4a01d086d39007ab86f125a37e537c1354fd8a5",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/15/15a82d19fa6b3d1f2972ba1eb4a01d086d39007ab86f125a37e537c1354fd8a5.png"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/top_photo_large.jpg",
+  "bytes": 11228680,
+  "sha256": "92a6f1186369423492f831a391e8b73db7dd4e86c48712bda999ad482a1f5d3c",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/92/92a6f1186369423492f831a391e8b73db7dd4e86c48712bda999ad482a1f5d3c.jpg"
+ },
+ {
+  "path": "Lectures/images/CrookedIsland/top_photo_small.png",
+  "bytes": 3297729,
+  "sha256": "9bfbe40c4dd3ee9e9cc696cf2a137f3605b09f73e17b74afe36a0c9e4c7a908c",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/9b/9bfbe40c4dd3ee9e9cc696cf2a137f3605b09f73e17b74afe36a0c9e4c7a908c.png"
+ },
+ {
   "path": "Lectures/images/Gouden kalf_2781.JPG",
   "bytes": 280952,
   "sha256": "131827263c08a571d3287f3ccb7b7d61cc3d64cfccb053b00276353031c78252",
   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/13/131827263c08a571d3287f3ccb7b7d61cc3d64cfccb053b00276353031c78252.jpg"
+ },
+ {
+  "path": "Lectures/images/Hawaii/A.jpg",
+  "bytes": 9987692,
+  "sha256": "b68459571a801f91b941e5dad9e084e79f8866ebcf69e476436e8c15c7ff610b",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/b6/b68459571a801f91b941e5dad9e084e79f8866ebcf69e476436e8c15c7ff610b.jpg"
+ },
+ {
+  "path": "Lectures/images/Hawaii/B.jpg",
+  "bytes": 22501329,
+  "sha256": "9a5dd1072d7c28e8aeb3d6e272ed94551715fa7fdb5a4a650de12787f1345889",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/9a/9a5dd1072d7c28e8aeb3d6e272ed94551715fa7fdb5a4a650de12787f1345889.jpg"
+ },
+ {
+  "path": "Lectures/images/Hawaii/C.jpg",
+  "bytes": 22937564,
+  "sha256": "823ba0da0ee504577ab78d0de19d269a0d2bc0f27d2cd89822ca4004fdd5480d",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/82/823ba0da0ee504577ab78d0de19d269a0d2bc0f27d2cd89822ca4004fdd5480d.jpg"
+ },
+ {
+  "path": "Lectures/images/Hawaii/D.jpg",
+  "bytes": 21037107,
+  "sha256": "273295322ada3a9736c1cefecea4214636130f1f4f25d05977a7fa08a77317f9",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/27/273295322ada3a9736c1cefecea4214636130f1f4f25d05977a7fa08a77317f9.jpg"
+ },
+ {
+  "path": "Lectures/images/Hawaii/E.jpg",
+  "bytes": 21470075,
+  "sha256": "eae2afb2acc0d08497542fb7260ff3d3c1f2ec262958dc44ebca5f534b1aa2bd",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/ea/eae2afb2acc0d08497542fb7260ff3d3c1f2ec262958dc44ebca5f534b1aa2bd.jpg"
+ },
+ {
+  "path": "Lectures/images/Hawaii/F.jpg",
+  "bytes": 21906364,
+  "sha256": "f40d85d2bd59521b2cc5247a07bb1ddfd109ec980522111acd88890d463d8e66",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/f4/f40d85d2bd59521b2cc5247a07bb1ddfd109ec980522111acd88890d463d8e66.jpg"
+ },
+ {
+  "path": "Lectures/images/Hawaii/G.jpg",
+  "bytes": 22916670,
+  "sha256": "e43c9b5c2dbfbb22c945520ea1729db8076f833f3ec03d7a8933286222fd21db",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/e4/e43c9b5c2dbfbb22c945520ea1729db8076f833f3ec03d7a8933286222fd21db.jpg"
+ },
+ {
+  "path": "Lectures/images/Hawaii/H.jpg",
+  "bytes": 21356078,
+  "sha256": "b032a79ecde1cb5df3ad4caf1c4c9024cb49d4677a7081c51850c977e65065bb",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/b0/b032a79ecde1cb5df3ad4caf1c4c9024cb49d4677a7081c51850c977e65065bb.jpg"
+ },
+ {
+  "path": "Lectures/images/Hawaii/I.jpg",
+  "bytes": 23076021,
+  "sha256": "6bc21134c4a4cba054199ac179703f90372fb6f6c3145e4ed80df2369071f9f1",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/6b/6bc21134c4a4cba054199ac179703f90372fb6f6c3145e4ed80df2369071f9f1.jpg"
+ },
+ {
+  "path": "Lectures/images/Hawaii/J.jpg",
+  "bytes": 20120479,
+  "sha256": "f6045927f4bee295c3137b8dbedbb676a07b893aba5cad2fc74b013261dd718d",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/f6/f6045927f4bee295c3137b8dbedbb676a07b893aba5cad2fc74b013261dd718d.jpg"
+ },
+ {
+  "path": "Lectures/images/Hawaii/cross_section_photo_large.jpg",
+  "bytes": 4973699,
+  "sha256": "257eb74ab4f0e7331edc7468960e5730b3742892ddcbdf31dd94b9695688e1c9",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/25/257eb74ab4f0e7331edc7468960e5730b3742892ddcbdf31dd94b9695688e1c9.jpg"
+ },
+ {
+  "path": "Lectures/images/Hawaii/cross_section_photo_small.jpg",
+  "bytes": 265188,
+  "sha256": "1771f733aa32e576f7df31f058703e86fd691b57d9345f30f8d81ee14dd4cdd5",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/17/1771f733aa32e576f7df31f058703e86fd691b57d9345f30f8d81ee14dd4cdd5.jpg"
+ },
+ {
+  "path": "Lectures/images/Hawaii/cross_section_photo_small.png",
+  "bytes": 6482942,
+  "sha256": "e88c9e5853eb57b833ed9105416cd9530b6172151464fc7083eb00ea61f6d904",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/e8/e88c9e5853eb57b833ed9105416cd9530b6172151464fc7083eb00ea61f6d904.png"
  },
  {
   "path": "Lectures/images/Oahu_reef_tides.jpg",
