@@ -252,6 +252,12 @@
   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/2d/2d06fa85490ed4139c11b7542ef70864f2611502888412cc8bdd29343bf6bbed.jpg"
  },
  {
+  "path": "Lectures/images/lava_flow.jpg",
+  "bytes": 614077,
+  "sha256": "e8c13043d06a32fe442404dc734e824457e9fce2190dd6a7c055fc434f4d9dd0",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/e8/e8c13043d06a32fe442404dc734e824457e9fce2190dd6a7c055fc434f4d9dd0.jpg"
+ },
+ {
   "path": "Lectures/images/marine_geo_molokai.jpg",
   "bytes": 12818707,
   "sha256": "d9762b3fa58a3735b06b60e5b946d75207931a3efdd5bbb266b887c955d4a65c",
